@@ -36,7 +36,10 @@ export default function Home() {
               Learning
             </a>{" "}
             center.
-          </p>
+          </p><ol>
+            <li>Save and see your changes instantly.</li>
+            <li>こんにちは</li>
+          </ol>
         </div>
         <div className={styles.ctas}>
           <a
